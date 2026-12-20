@@ -1,0 +1,30 @@
+Project Title:
+Software Testing and Quality Assurance of
+Automation Exercise Website
+
+Application Under Test:
+Automation Exercise
+
+Website:
+https://automationexercise.com/
+
+Programming Language:
+Python
+
+UI Automation:
+Selenium WebDriver
+
+Testing Framework:
+Pytest
+
+API Testing:
+Python Requests
+
+Test Management:
+JIRA
+
+Test Data:
+CSV
+
+Continuous Integration:
+GitHub Actions
